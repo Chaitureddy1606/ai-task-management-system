@@ -4,7 +4,7 @@ A comprehensive AI-powered task management system with intelligent employee assi
 
 ## 🚀 Live Demo
 
-**Streamlit Cloud Deployment:** [Your Streamlit App URL]
+**Streamlit Cloud Deployment:
 **GitHub Repository:** https://github.com/Chaitureddy1606/ai-task-management-system
 
 ## ✨ Features
