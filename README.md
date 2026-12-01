@@ -246,4 +246,4 @@ If you encounter any issues:
 
 ---
 
-**Made with ❤️ using Streamlit and AI** 
+
